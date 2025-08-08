@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="input.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>กรุณากรอกข้อมูลส่วนตัว</h1>
+    <h2>📌 ส่วนที่ 1: ข้อมูลส่วนตัวของผู้สมัคร</h2>
+คำนำหน้าชื่อ : <select name="me">
+    <option disabled>--เลือกคำนำหน้าชื่อ--</option>
+    <option>นาย</option>
+    <option>นาง</option>
+    <option>นางสาว</option>
+</select>
+ชื่อ : <input type="text">
+นามสกุล : <input type="text"><br>
+เลขประจำตัวประชาชน(13หลัก) : <input type="text" maxlength="13"> <br>
+วันเดือนปีเกิด : <input type="date">
+ิอายุ : <input type="number"><br>
+เพศ : <input type="radio" name="gender">ชาย
+    <input type="radio" name="gender">หญิง<br>
+สัญชาติ : <input type="text"> 
+เชื้อชาติ : <input type="text">
+ศาสนา : <input type="text"><br>
+เบอร์โทรศัพท์ : <input type="tel">
+Email : <input type="email"><br><br>
+ที่อยู่ : <textarea></textarea><br>
+    <h2>📌ส่วนที่ 2: ข้อมูลการสมัครเรียน</h2>
+วุฒการศึกษาที่จบมา : <select name="you">
+    <option disabled>--เลือกวุฒการศึกษา--</option>
+    <option>ม.6</option>
+    <option>ปวช.</option>
+    <option>ปวส.</option>
+</select> 
+ชื่อสถานศึกษาที่จบ : <input type="text"><br>
+ปีที่จบ : <input type="number">
+GPA : <input type="number" step="0.01"><br>
+สาขสที่สมัคร : <select>
+    <option disabled>--เลือกสาขาที่สมัคร--</option>
+    <option>IT</option>
+    <option>ITI</option>
+    <option>INE</option>
+    <option>INET</option>
+    </select><br><br>
+เหตุผลที่เลือกสาขา : <textarea></textarea>
+    <h2>📌 ส่วนที่ 3: ประวัติการศึกษา</h2>
+<h3>ประถมศึกษา</h3>
+สถานศึกษา : <input type="text">
+จังหวัด : <input type="text"><br>
+ปีที่เข้า : <input type="number">
+ปีที่จบ : <input type="number"><br>
+วุฒที่ได้รับ : <input type="text">
+GPA : <input type="number" step="0.01">
+<h3>มัธยมต้น</h3>
+สถานศึกษา : <input type="text">
+จังหวัด : <input type="text"><br>
+ปีที่เข้า : <input type="number">
+ปีที่จบ : <input type="number"><br>
+วุฒที่ได้รับ : <input type="text">
+GPA : <input type="number" step="0.01">
+<h3>มัธยมปลาย/ปวช./ปวส.</h3>
+สถานศึกษา : <input type="text">
+จังหวัด : <input type="text"><br>
+ปีที่เข้า : <input type="number">
+ปีที่จบ : <input type="number"><br>
+<h3>📌ส่วนที่ 4: เอกสารแนบ</h3>
+<ul>
+    <li>แนบไฟล์สำเนาบัตรประชาชน</li>
+    <input type="file">
+</ul>
+<ul>
+    <li>แนบไฟล์วุฒิการศึกษา (เช่น ปพ.1)</li>
+    <input type="file">
+</ul>
+<input type="checkbox" required>ข้าพเจ้ายินยอมในการส่งเอกสารทั้งหมด <br><br>
+<input type="reset">
+<input type="submit">
+</body>
+</html>
